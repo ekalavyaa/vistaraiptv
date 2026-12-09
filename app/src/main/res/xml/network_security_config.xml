@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Streams live on arbitrary hosts and about a third of some sources only offer http, so cleartext
+  stays allowed by default. Playlist hosts we ship or rewrite links to always serve https, so
+  cleartext to them is refused. Keep the list in sync with SourceValidator.httpsOnlyHosts.
+  Users can also hide every non-https channel from the source menu.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">github.com</domain>
+        <domain includeSubdomains="true">github.io</domain>
+        <domain includeSubdomains="true">githubusercontent.com</domain>
+    </domain-config>
+</network-security-config>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Antennae -->
+    <path android:strokeColor="#00D4FF" android:strokeWidth="4"
+        android:strokeLineCap="round" android:pathData="M39,24 L49,35 M69,24 L59,35"/>
+    <path android:fillColor="#00D4FF" android:pathData="M33,16 A5,5 0,1 0,43 16 A5,5 0,1 0,33 16"/>
+    <path android:fillColor="#FF2D7A" android:pathData="M65,16 A5,5 0,1 0,75 16 A5,5 0,1 0,65 16"/>
+    <!-- TV body -->
+    <path android:fillColor="#6A00FF" android:pathData="M25,34 Q25,29 31,29 H77 Q83,29 83,35 V70 Q83,77 76,77 H32 Q25,77 25,70 Z"/>
+    <path android:fillColor="#0A0F2D" android:pathData="M31,36 Q31,34 35,34 H73 Q77,34 77,38 V67 Q77,71 73,71 H35 Q31,71 31,67 Z"/>
+    <!-- Play symbol -->
+    <path android:fillColor="#FFFFFF" android:pathData="M45,42 Q45,39 48,41 L65,51 Q68,53 65,55 L48,65 Q45,67 45,63 Z"/>
+    <!-- Orbit accent -->
+    <path android:strokeColor="#FF8A00" android:strokeWidth="4.5"
+        android:strokeLineCap="round" android:pathData="M23,72 Q55,88 86,67"/>
+    <path android:strokeColor="#00D4FF" android:strokeWidth="2.5"
+        android:strokeLineCap="round" android:pathData="M24,72 Q20,68 21,63"/>
+</vector>

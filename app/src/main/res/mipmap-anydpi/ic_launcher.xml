@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fallback for Android 7 (API 24-25), which has no adaptive icons. API 26+ uses mipmap-anydpi-v26. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/vistara_navy" />
+    <item android:drawable="@drawable/ic_vistara_tv_foreground" />
+</layer-list>

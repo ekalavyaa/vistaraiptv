@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vistara_navy">#0A0F2D</color>
+    <color name="vistara_purple">#6A00FF</color>
+    <color name="vistara_pink">#FF2D7A</color>
+    <color name="vistara_orange">#FF8A00</color>
+    <color name="vistara_cyan">#00D4FF</color>
+    <color name="vistara_white">#FFFFFF</color>
+</resources>

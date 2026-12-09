@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.VistaraTV" parent="android:Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">@color/vistara_purple</item>
+        <item name="android:navigationBarColor">@color/vistara_navy</item>
+        <item name="android:statusBarColor">@color/vistara_navy</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/vistara_navy</item>
+    </style>
+
+    <style name="Theme.VistaraTV.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/vistara_navy</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_vistara_tv_splash</item>
+        <item name="postSplashScreenTheme">@style/Theme.VistaraTV</item>
+    </style>
+</resources>
